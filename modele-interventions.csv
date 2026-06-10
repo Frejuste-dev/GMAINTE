@@ -1,0 +1,7 @@
+nom_equipement,type,date,heure_debut,heure_fin,technicien,statut,notes,annee
+LAPTOP-DSI-01,Mise à jour,2025-03-15,09:00,11:30,Ephrem TROH,Réalisée,Mise à jour Windows 11 + antivirus,2025
+DESKTOP-DAF-01,Nettoyage,2025-04-20,14:00,15:00,Support Info,Réalisée,Dépoussiérage complet,2025
+PRINTER-DRH-01,Vérification,2025-05-10,10:00,11:00,Support Info,Réalisée,Vérification têtes impression,2025
+SRV-DSI-01,Vérification,2025-06-08,08:00,12:00,Ephrem TROH,Réalisée,Audit disques et logs système,2025
+LAPTOP-DSI-01,Remplacement,2025-09-15,09:00,17:00,Ephrem TROH,Réalisée,Remplacement batterie,2025
+DESKTOP-DAF-01,Mise à jour,2025-10-20,09:00,10:30,Support Info,Réalisée,Mise à jour pilotes,2025

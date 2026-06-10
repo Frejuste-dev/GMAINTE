@@ -1,0 +1,8 @@
+nom,type,serie,marque,site,direction,service,assigne,date_achat,statut
+LAPTOP-DSI-03,LAPTOP,SN2024100,Dell Latitude 5540,Siège Abidjan,DSI,Infrastructure,Ephrem TROH,2024-03-10,Actif
+DESKTOP-DAF-03,DESKTOP,SN2023101,HP EliteDesk 800,Siège Abidjan,DAF,Comptabilité,Kouassi Ahou,2023-07-15,Actif
+PRINTER-DC-02,PRINTER,SN2022102,Brother HL-L2350DW,Agence Cocody,DC,Marketing,Ama Séka,2022-11-20,Actif
+SRV-BKE-01,Serveur,SN2021103,Dell PowerEdge R540,Site Bouaké,DSI,Infrastructure,Drissa Coulibaly,2021-06-01,Actif
+ONDULEUR-COCO-01,Autre,SN2020104,APC Smart-UPS 1500,Agence Cocody,DSI,Infrastructure,Ephrem TROH,2020-09-14,Actif
+LAPTOP-DRH-02,LAPTOP,SN2024105,Lenovo ThinkPad E14,Agence Yopougon,DRH,Formation,Brice Konan,2024-01-22,Actif
+DESKTOP-DG-02,DESKTOP,SN2019106,HP EliteDesk 705,Siège Abidjan,DG,Secrétariat Général,Adjoua Koffi,2019-05-08,Actif
